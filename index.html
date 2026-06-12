@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog Page</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        body{
+            font-family:'Poppins', sans-serif;
+            background-color:#f4f4f4;
+            margin:0;
+            padding:20px;
+        }
+
+        h1{
+            text-align:center;
+            color:#0f766e;
+            font-size: 42px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 5px
+            rgba(0,0,0,0.2);
+        }
+
+        .blog-container{
+            max-width:900px;
+            margin:auto;
+        }
+
+        .post{
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .post:hover{
+            transform:translateY(-5px);
+            background:#fdf6ec;
+        }
+
+        .title{
+            color:#2c3e50;
+            margin-bottom:10px;
+        }
+
+        .info{
+            color:gray;
+            font-size:14px;
+            margin-bottom:10px;
+        }
+
+        .summary{
+            color:#444;
+            line-height:1.6;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>My Blog Page</h1>
+    <p style="text-align: center;color: gray;">
+        Sharing Knowledge about Web Development
+    </p>
+
+    <div class="blog-container">
+
+        <div class="post">
+            <h2 class="title">Getting Started with Web Development</h2>
+            <p class="info">By Haripriya | June 4, 2026</p>
+            <p class="summary">
+                Web development is the process of creating websites using
+                HTML, CSS, and JavaScript. It is one of the most popular
+                skills for beginners entering the tech industry.
+            </p>
+        </div>
+
+        <div class="post">
+            <h2 class="title">Why Learn CSS?</h2>
+            <p class="info">By Haripriya | June 7, 2026</p>
+            <p class="summary">
+                CSS helps make websites attractive and responsive.
+                It allows developers to control colors, layouts,
+                animations, and overall design.
+            </p>
+        </div>
+
+        <div class="post">
+            <h2 class="title">Benefits of JavaScript</h2>
+            <p class="info">By Haripriya | June 10, 2026</p>
+            <p class="summary">
+                JavaScript brings interactivity to websites. It enables
+                features such as form validation, dynamic content updates,
+                and user-friendly web applications.
+            </p>
+        </div>
+
+    </div>
+    <footer style="text-align: center;margin-top: 30px;color: gray;">
+        © 2026 Haripriya | Simple Blog Website
+    </footer>
+
+</body>
+</html>
